@@ -294,6 +294,10 @@ h2 {
   .grid-image-25 {
     grid-area: 30/30;
   }
+
+  .grid-image-32 {
+    grid-area: 31/31;
+  }
 }
 
 
