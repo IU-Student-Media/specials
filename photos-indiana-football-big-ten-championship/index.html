@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <!-- Title (pulls from metadata.json) -->
+    <title></title>
+
+    <!-- favicon -->
+    <link rel="SHORTCUT ICON"
+        href="https://s3.amazonaws.com/snwceomedia/ids/f07d2fab-1ce4-46fd-b3b3-44a57ab9fb95.sized-1000x1000.jpg">
+
+    <!-- CSS stylesheets -->
+    <link rel="stylesheet" href="css/normalize.css"> <!-- normalize — removes default browser styles -->
+    <link rel="stylesheet" href="css/ids.css"> <!-- IDS stylesheet — default IDS styles -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Local stylesheet — put all your design choices here -->
+
+    <!-- Font Awesome — for the social media icons and hamburger menu icon -->
+    <script src="https://kit.fontawesome.com/ea52966d59.js" crossorigin="anonymous"></script>
+
+    <!-- SOCIAL CARDS — will pull data from metadata.json to automatically update. -->
+    <meta property="og:url" content="http://specials.idsnews.com/photos-indiana-football-big-ten-championship" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="PHOTOS: Indiana football win the Big Ten Championship" />
+    <meta property="og:description" content="The Indiana football team won the final Big Ten Championship against UCLA 31-21" />
+    <meta property="og:site_name" content="IDS News">
+    <meta property="og:image" content="https://s3.amazonaws.com/snwceomedia/ids/b1350811-2301-466f-912d-69b66ac41d2b.original.jpg" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@idsnews">
+    <meta name="twitter:creator" content="@idsnews">
+    <meta name="twitter:title" content="PHOTOS: Indiana football win the Big Ten Championship">
+    <meta name="twitter:description" content="The Indiana football team won the final Big Ten Championship against UCLA 31-21">
+    <meta name="twitter:image" content="https://s3.amazonaws.com/snwceomedia/ids/b1350811-2301-466f-912d-69b66ac41d2b.original.jpg">
+
+    <!-- START Ad content: this goes in the head content -->
+    <!-- don't mess with this — it will work all on it's own :-) -->
+    <script async='async' src='https://www.googletagservices.com/tag/js/gpt.js'></script>
+    <script>
+        var googletag = googletag || {};
+        googletag.cmd = googletag.cmd || [];
+    </script>
+    <script>
+        googletag.cmd.push(function () {
+            //all other leaderboards
+            var mapping1 = googletag.sizeMapping()
+                .addSize([768, 0], [728, 90]) // Desktops and Tablets
+                .addSize([0, 0], [320, 50]) // Mobile devices
+                .build();
+            googletag.defineSlot('/32635621/ids_specials1_leaderboard_728x90', [[728, 90], [320, 50]], 'div-gpt-ad-1512489859064-0').defineSizeMapping(mapping1).addService(googletag.pubads());
+            googletag.defineSlot('/32635621/ids_specials2_leaderboard_728x90', [[728, 90], [320, 50]], 'div-gpt-ad-1512489859064-1').defineSizeMapping(mapping1).addService(googletag.pubads());
+            googletag.defineSlot('/32635621/ids_specials3_rectangle_300x250', [300, 250], 'div-gpt-ad-1512489859064-2').addService(googletag.pubads());
+            googletag.defineSlot('/32635621/ids_specials4_rectangle_300x250', [300, 250], 'div-gpt-ad-1512489859064-3').addService(googletag.pubads());
+            googletag.defineSlot('/32635621/ids_specials5_rectangle_300x250', [300, 250], 'div-gpt-ad-1512489859064-4').addService(googletag.pubads());
+            googletag.pubads().enableSingleRequest();
+            googletag.pubads().collapseEmptyDivs();
+            googletag.enableServices();
+        });
+    </script>
+</head>
+
+<body>
+    <!-- Google Tag Manager -->
+    <!-- (also don't have to worry about this at all) -->
+    <noscript>
+        <iframe src="//www.googletagmanager.com/ns.html?id=GTM-NBJX8F" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <script src="js/googleTagManager.js"></script>
+
+    <div class="helper"></div>
+
+    <!--Header-->
+    <header>
+
+        <!-- Transparent navbar -->
+        <nav>
+            <ul>
+                <li class="logo">
+                    <a href="https://www.idsnews.com">
+                        <!-- IDS LOGO SVG -->
+                        <svg viewBox="0 0 163.17 68.85">
+                            <path style="fill:white;" d="M0,67.77V1.08H19.89V67.77Z" />
+                            <path style="fill:white;"
+                                d="M32.85,67.77V1.08H58.32c19.44,0,38.34,6.21,38.34,33.3,0,26.64-20.07,33.39-39.6,33.39ZM52.74,50.4h5.85c12.06,0,17.91-4.41,17.91-16s-5.67-15.3-18.81-15.3H52.74Z" />
+                            <path style="fill:white;"
+                                d="M98.82,59l9.54-13.59c6.66,4.59,15.93,7,23.31,7,9.45,0,11.7-2.16,11.7-4.86s-2.7-3.78-12.51-4.59c-14.31-1.17-28.26-4.86-28.26-21.15C102.6,5.67,115.83,0,131,0c15.84,0,24.48,4.05,29.16,7.83l-9.9,14.31c-3.78-2.52-12.33-4.77-19-4.77s-8.73,1.08-8.73,3.69c0,3.24,2.79,4.05,12.69,4.86,14.94,1.26,28,4.14,28,20.7,0,13.5-11.52,22.23-30.87,22.23C114.66,68.85,105.84,64.53,98.82,59Z" />
+                        </svg>
+                    </a>
+                    <span id="slug"></span> <!-- slug auto pulls from metadata.json -->
+                </li>
+                <li class="toggle">
+                    <i class="fas fa-bars fa-lg"></i>
+                </li>
+                <li id="socials" class="item">
+                    <!-- links generate automatically from metadata.json -->
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Headline, subhed -->
+        <!-- feel free to change this up — you don't need it to have data scroll speed, 
+        doesn't have to be centered, doesn't have to be 2 lines, etc. (see header options in css directions for more inspo) -->
+        <div class="headline-container">
+            <!-- <h1 data-scroll-speed="2">‘They don’t want to not work’</h1> -->
+            <h2 data-scroll-speed="3">PHOTOS: Indiana football win the Big Ten Championship</h2>
+        </div>
+
+    </header>
+
+    <!-- main article -->
+    <main>
+        <p class="caption header-caption"><span class="credit" style="display: block;">Trinity Mackenzie | <strong>IDS</strong></span>
+            The Indiana football team celebrates after winning the Big Ten Championship against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The contest was the final Big Ten Championship game.
+        </p>
+        <article>
+            <div class="bylines">
+                <div id="bylines">
+                    <!-- update bylines in metadata.json -->
+                </div>
+                <!-- TO DO update pub_date in metadata.json -->
+                <p id="pubdate"></p>
+            </div>
+            <div class="story">
+                <div class="ad-block">
+				    <div class="ad-code">
+					    <br>
+					    <div id='div-gpt-ad-1512489859064-0'>
+						    <script>
+						    googletag.cmd.push(function () { googletag.display('div-gpt-ad-1512489859064-0'); });
+						    </script>
+					    </div>
+				    </div>
+			    </div>
+            </div>
+
+            <div class="imagegrid">
+                <figure class="grid-image-2">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/e938488b-1b9d-4e8c-b856-7878eb6c9969.original.jpg"
+                        alt="alttext">
+                    <figcaption><p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Fifth-year defensive lineman Tyrique Tucker holds up an Indiana belt after winning the Big Ten Championship on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Tucker had one tackle in the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-3">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/949ffaa6-5b43-47e6-864d-df80a4d16960.original.jpg"
+                        alt="alttext">
+                    <figcaption><p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Indiana head coach Curt Cignetti lifts the Big Ten Championship trophy after a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Cignetti had just finished a post-game interview.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-4">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/272e70c3-f8d8-4365-a1e3-91fb8f8f74a4.original.jpg"
+                        alt="alttext">
+                    <figcaption><p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Redshirt senior linebacker Isaiah Jones kisses the Big Ten Championship trophy Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Jones had five tackles in the game.
+                    </figcaption>
+                </figure>
+                <!-- Katie Photos -->
+                <figure class="grid-image-5">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/304b6178-dca5-4579-a836-b0787d418b1b.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Redshirt senior defensive lineman Stephen Daley celebrates after sacking UCLA’s quarterback in a game Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Daley sacked the UCLA quarterback for a loss of 3 yards. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-6">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/5ada19f4-f9d3-412d-a050-c29770c10584.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        An Indiana cheerleader stunts facing the crowd in Meta Glasses before the IU versus UCLA Big Ten Championship begins on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Meta influencers were all along the sidelines videoing their view of the game. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-7">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/7d6a91b3-6bd5-4b1f-92db-98daebc70ef8.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Head coach Curt Cignetti holds up the Big Ten Championship trophy after beating UCLA 31-21 Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The Hoosiers won the final Big Ten Championship game. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-9">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/e4318d48-1d40-4786-9e8e-19030e26e301.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Freshman linebacker Jacob Savage tackles UCLA senior quarterback Ty Dieffenbauch in a game Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Savage forced Dieffenbauch to throw an incomplete pass before the sack. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-10">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/b35bd45d-6635-480c-9b99-ff302c7e1205.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Senior running back Lee Beebe Jr. runs the ball downfield past the defenders quarter in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Beebe Jr. eclipsed 1,000 rushing yards for the season during the game. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-11">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/b23b01ce-e040-470e-a092-7cf22ed1342a.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Senior linebacker Amare Ferrell (left) and redshirt senior linebacker Isaiah Jones (right) tackle UCLA senior wide receiver Semaj Morgan on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Ferrell and Jones ran the defensive line and had 11 tackles between them. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-12">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/1c27eabe-c430-4548-85f4-38cf834370b5.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Junior wide receiver Charlie Becker (left) celebrates with junior running back Turbo Richard (right) on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Richard rushed 41 yards to prompt the celebration. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-13">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/052f8a5a-7575-4fe0-879d-de5d570052c1.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        An Indiana fan waves an old rally towel at the start of the fourth quarter in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The fan was decked out in buttons he had collected over the years of Indiana football. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-14">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/f1960b72-f2ce-4c82-804b-1302b92aa54b.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Redshirt senior defensive back Ryland Gandy holds up a “W” with his hands after the Hoosiers won their conference championship on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Gandy had two tackles against UCLA. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-15">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/f247635c-1d72-4cd0-8ede-1e32d09502a2.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        An Indiana fan points to the jumbotron after a flag was thrown on the play Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The flag was called back, and both UCLA and Indiana finished the first quarter with 1-5 penalties. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-16">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/cab86554-ff95-4a9c-b785-41836934f60c.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Freshman linebacker Henry Ohlinger hypes up the crowd Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The Hoosiers encouraged the crowd to get energetic after the opposing team kicked off.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-17">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/bd98abd3-2074-4dcc-955a-8aea3684928f.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Junior wide receiver Charlie Becker leaps through the UCLA defense on special teams Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Becker caught the punt and ran 22 yards on the return.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-18">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/eb54fa2c-747b-4875-bf17-d180e8af2e4d.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Junior linebacker Rolijah Hardy (left) and senior defensive back Amare Ferrell (right) high five Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Hardy pushed a UCLA player out of bounds before they could reach the first-down marker.
+                    </figcaption>
+                </figure>
+                <!-- Trinity Photos -->
+                <figure class="grid-image-19">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/0c96a248-9804-4ec3-9101-d4e728433e39.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Redshirt senior linebacker Isaiah Jones runs into the endzone in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Jones scored the touchdown after picking up a fumble from UCLA.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-20">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/8f2d5fd1-e8bc-4429-9255-ffcaf731a2c8.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Senior running back Turbo Richard runs with the ball in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Richard averaged 5.5 yards per carry.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-21">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/43b1dd35-2b8e-4691-bbc1-0aaa9022f143.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Fifth-year defensive back Ryland Gandy celebrates a stop in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Gandy had three total tackles in the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-22">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/4af48c52-2528-40c0-bea6-25cab0658bd9.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Senior running back Lee Beebe Jr. celebrates a first-down stop in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Beebe averaged 4.9 rushing yards.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-23">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/56c9f86c-2d90-4aaa-9eac-fb76b221d304.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Indiana head coach Curt Cignetti lifts the Big Ten Championship trophy after a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The Hoosiers celebrated by kissing the trophy and playing in the confetti.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-24">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/faa25b9f-6f9f-4cbe-8a10-1d008bdf00c7.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Junior wide receiver Charlie Becker (left) and fifth-year defensive lineman Tyrique Tucker (right) celebrate after winning the Big Ten Championship against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The Hoosiers received t-shirts and hats immediately following the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-25">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/b1350811-2301-466f-912d-69b66ac41d2b.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Katie Newett | <b>IDS</b></p>
+                        Redshirt senior defensive lineman Kellan Wyatt holds up the Big Ten Championship trophy after beating UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Wyatt had two tackles against UCLA. 
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-26">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/b2894521-ef9c-45ef-82b7-450b26cee9dd.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Indiana University Feature Twirler Breanna Dickey and IU Marching Hundred drum major Audrie Wirthwein hug before the last play of the Big Ten Championship game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The band played and cheered with the crowd throughout the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-27">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/2072033b-6a33-423d-b1fe-d4b7674817a9.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Fifth-year defensive lineman Tyrique Tucker holds up an Indiana belt after winning the Big Ten Championship on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Tucker had one tackle in the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-28">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/6ba3e9a3-9025-4fa0-af88-886ed2f3dd93.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Fifth-year wide receiver Tyler Morris scores a touchdown in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The touchdown was 43 yards.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-29">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/508bde29-fe9f-4fd1-850c-fabf32b5906f.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        An Indiana fan holds a sign in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The stadium was filled with a majority of Indiana fans.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-30">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/d5cf1695-79e2-4b9e-9c1b-1a17dbb25890.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Junior wide receiver Charlie Becker catches a touchdown pass in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Becker broke Indiana’s single-season receiving yards record in the game.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-31">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/444938bd-8ad9-4e11-bda8-ed35e44800ee.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Indiana head coach Curt Cignetti frowns after a sack in a game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. The Hoosiers were sacked three times.
+                    </figcaption>
+                </figure>
+                <figure class="grid-image-32">
+                    <img src="https://s3.amazonaws.com/snwceomedia/ids/dd8f03ed-0134-4928-b756-c0f975b77229.original.jpg" alt="alttext">
+                    <figcaption>
+                        <p class="credit">Trinity Mackenzie | <b>IDS</b></p>
+                        Senior kicker Nico Radicic kicks the ball in the Big Ten Championship game against UCLA on Dec. 5, 2026, at Lucas Oil Stadium in Indianapolis. Radicic made the 34-yard field goal in the first quarter.
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="story">
+                <div class="ad-block">
+				    <div class="ad-code">
+					    <br>
+					    <div id='div-gpt-ad-1512489859064-1'>
+						    <script>
+						    googletag.cmd.push(function () { googletag.display('div-gpt-ad-1512489859064-1'); });
+						    </script>
+					    </div>
+				    </div>
+			    </div>
+
+                <!-- small bios -->
+                <div class="author-bios">
+                    <!-- update bios in metadata.json -->
+                    <!-- delete this div if you don't want them to show up -->
+                </div>
+
+                <p class="donate">
+                    <em>Like what you're reading?</em><br>
+                    Support independent, award-winning student journalism.
+                    <a href="" target="_blank">Donate.</a>
+                </p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+
+        <div class="footer-row">
+            <!-- IDS LOGO SVG -->
+            <div class="logo">
+                <a href="https://idsnews.com">
+                    <svg viewBox="0 0 163.17 68.85">
+                        <path style="fill:#990000;" d="M0,67.77V1.08H19.89V67.77Z" />
+                        <path style="fill:#990000;"
+                            d="M32.85,67.77V1.08H58.32c19.44,0,38.34,6.21,38.34,33.3,0,26.64-20.07,33.39-39.6,33.39ZM52.74,50.4h5.85c12.06,0,17.91-4.41,17.91-16s-5.67-15.3-18.81-15.3H52.74Z" />
+                        <path style="fill:#990000;"
+                            d="M98.82,59l9.54-13.59c6.66,4.59,15.93,7,23.31,7,9.45,0,11.7-2.16,11.7-4.86s-2.7-3.78-12.51-4.59c-14.31-1.17-28.26-4.86-28.26-21.15C102.6,5.67,115.83,0,131,0c15.84,0,24.48,4.05,29.16,7.83l-9.9,14.31c-3.78-2.52-12.33-4.77-19-4.77s-8.73,1.08-8.73,3.69c0,3.24,2.79,4.05,12.69,4.86,14.94,1.26,28,4.14,28,20.7,0,13.5-11.52,22.23-30.87,22.23C114.66,68.85,105.84,64.53,98.82,59Z" />
+                    </svg>
+                    <span class="show-desktop"> | Indiana Daily Student</span>
+                </a>
+            </div>
+            <a class="subscribe show-desktop" href="https://www.idsnews.com/page/newsletters" target="_blank">
+                SUBSCRIBE
+            </a>
+            <div class="socials">
+                <a href="https://www.facebook.com/idsnews" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com/idsnews" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/idsnews/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://open.spotify.com/show/2XFEmhbtKuLVV6tAJl7Lx3?si=h1A1_1ETSL-GVcjgRqynqw&nd=1"
+                    target="_blank"><i class="fab fa-spotify"></i></a>
+            </div>
+        </div>
+        <div class="links">
+            <p><a href="https://www.idsnews.com/page/contact" target="_blank">Contact us</a></p>
+            <p><a href="https://www.idsnews.com/page/employment" target="_blank">Employment</a></p>
+            <p><a href="https://www.idsnews.com/page/policies" target="_blank">Policies</a></p>
+            <p><a href="https://s3.amazonaws.com/snwceomedia/ids/45e13f9c-6411-4947-8db6-2bf00b0e8d93.original.pdf"
+                    target="_blank">Advertising</a></p>
+            <p><a href="https://issuu.com/idsnews/docs/binder1_357aeeb2b95e46" target="_blank">Print edition</a></p>
+            <p><a href="https://www.idsnews.com/page/contact" target="_blank">Write to us</a></p>
+        </div>
+        <p class="copyright"><small>All content &copy; 2022 Indiana Daily Student</small></p>
+    </footer>
+
+    <!-- Jquery cdn — used to set data scroll speed (set in ids.js file) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/ads.js"></script>
+    <script src="js/ids.js"></script>
+    <script src="js/metadata.js"></script>
+</body>
+
+</html>
