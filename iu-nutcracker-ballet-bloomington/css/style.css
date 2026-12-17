@@ -133,6 +133,7 @@ No media query for `xs` since this is the default */
     top: 0;
     left: 0;
     width: 100vw;
+    pointer-events: none;
   }
 
   .snow-header {
@@ -168,6 +169,7 @@ No media query for `xs` since this is the default */
     height: 100vh;
     overflow: hidden;
     width: 100vw;
+    pointer-events: none;
 }
 
 .snowflake {
